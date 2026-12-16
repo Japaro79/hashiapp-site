@@ -1,0 +1,37 @@
+# HashiApp
+
+> App para Android de seguimiento personal de la enfermedad de Hashimoto y del hipotiroidismo. Funciona sin internet, sin cuenta y sin servidor: los datos se guardan solo en el móvil. Gratis y sin anuncios. Próximamente en Google Play.
+
+HashiApp no es un producto sanitario: no diagnostica, no prescribe y no sustituye a un profesional sanitario.
+
+## Qué hace
+
+- Registra la toma de levotiroxina y cuenta la ventana de absorción: 60 minutos para café y desayuno, 4 horas para hierro y calcio.
+- Avisa si se apunta café, hierro o calcio dentro de la ventana, y pregunta antes de una segunda toma el mismo día.
+- Registra síntomas con un toque (leve, media, fuerte) o en escala de 1 a 10.
+- Guarda TSH, T4 libre, T3 libre, anti-TPO y anti-tiroglobulina, a mano o leyendo el PDF del laboratorio en el móvil.
+- Muestra tendencias de síntomas junto a pasos, pulso en reposo y sueño profundo (lectura opcional desde Health Connect).
+- Incluye 24 recetas con filtros de dieta.
+- Bloqueo con PIN o huella, copias de seguridad en fichero y borrado completo de datos.
+
+## Páginas
+
+- [Inicio](https://hashiapp.es/)
+- [Sobre HashiApp](https://hashiapp.es/sobre-nosotros.html)
+- [Política de privacidad](https://hashiapp.es/privacidad.html)
+- [Condiciones de uso](https://hashiapp.es/condiciones.html)
+- [Aviso legal](https://hashiapp.es/aviso-legal.html)
+
+## Guías
+
+- [Primeros pasos con HashiApp](https://hashiapp.es/guias/primeros-pasos.html)
+- [Levotiroxina, café, hierro y calcio: la ventana de absorción](https://hashiapp.es/guias/ventana-de-absorcion.html)
+- [Registrar tus síntomas en segundos](https://hashiapp.es/guias/registrar-sintomas.html)
+- [Guardar tus analíticas: a mano o desde el PDF](https://hashiapp.es/guias/analiticas-desde-pdf.html)
+- [Tendencias y datos de salud del móvil](https://hashiapp.es/guias/tendencias-y-salud.html)
+- [Recetas y filtros de dieta](https://hashiapp.es/guias/recetas.html)
+- [Copias de seguridad, PIN y borrado de datos](https://hashiapp.es/guias/copias-y-pin.html)
+
+## Contacto
+
+hola@hashiapp.es

@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>App para el seguimiento de Hashimoto e hipotiroidismo | HashiApp</title>
+    <meta
+      name="description"
+      content="App para llevar tu Hashimoto o hipotiroidismo: síntomas, levotiroxina con su ventana de absorción, analíticas desde el PDF del laboratorio y recetas. Tus datos nunca salen del móvil."
+    />
+    <link rel="canonical" href="https://hashiapp.es/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:site_name" content="HashiApp" />
+    <meta property="og:url" content="https://hashiapp.es/" />
+    <meta property="og:title" content="HashiApp · Tu tiroides, en orden y en tu móvil" />
+    <meta
+      property="og:description"
+      content="Síntomas, medicación, analíticas y recetas para Hashimoto e hipotiroidismo. Sin cuentas y sin internet: tus datos se quedan en tu móvil."
+    />
+    <meta property="og:image" content="https://hashiapp.es/og-image.png" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="theme-color" content="#070a08" />
+    <link rel="icon" href="logo.svg" type="image/svg+xml" />
+    <link rel="icon" href="favicon.png" sizes="48x48" />
+    <link rel="apple-touch-icon" href="icon.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://hashiapp.es/#website",
+            "name": "HashiApp",
+            "url": "https://hashiapp.es/",
+            "inLanguage": "es-ES"
+          },
+          {
+            "@type": "MobileApplication",
+            "name": "HashiApp",
+            "operatingSystem": "Android 8.0 o superior",
+            "applicationCategory": "HealthApplication",
+            "softwareVersion": "0.1.14",
+            "inLanguage": "es-ES",
+            "description": "Seguimiento personal de Hashimoto e hipotiroidismo: síntomas, levotiroxina con su ventana de absorción, analíticas importadas del PDF del laboratorio y recetas con filtros de dieta. Todos los datos se quedan en el móvil."
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿HashiApp sustituye a mi médico?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. HashiApp no diagnostica ni recomienda tratamientos. Te ayuda a registrar lo que te pasa y a llevarlo ordenado a la consulta. Cualquier cambio en tu medicación lo decide tu médico."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Dónde se guardan mis datos?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Solo en tu móvil. La app no tiene permiso para conectarse a internet, no pide cuenta y no hay ningún servidor. Nadie más, tampoco nosotros, puede ver lo que registras."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Y si cambio de móvil o lo pierdo?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Haz una copia de seguridad desde Ajustes. Es un archivo con la fecha en el nombre que puedes guardar donde quieras, por ejemplo en Google Drive, y restaurar en el móvil nuevo. Sin copia, si pierdes el móvil se pierden los datos."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cómo importo mis analíticas?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Abre el PDF que te da el laboratorio desde la pestaña Laboratorio. La app lee los valores de tiroides en el propio móvil y te los enseña para que los revises antes de guardar. También puedes apuntarlos a mano."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿En qué móviles funciona?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "En Android 8.0 o superior. La versión de iPhone llegará más adelante."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <link rel="stylesheet" href="home.css" />
+    <script>
+      document.documentElement.classList.add('js');
+      try {
+        const saved = localStorage.getItem('theme');
+        if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav" id="arriba">
+  <a class="brand" href="./" aria-label="HashiApp, inicio"><img src="icon.png" alt="" width="26" height="26" />HashiApp</a>
+  <a class="l" href="#medicacion">Medicación</a><a class="l" href="#app">La app</a><a class="l" href="#recetas">Recetas</a><a class="l" href="#privacidad">Privacidad</a><a class="l" href="#guias">Guías</a><a class="l" href="#preguntas">Preguntas</a>
+  <a class="btn" href="#beta">Probar la beta</a>
+</header>
+<main id="contenido">
+
+<div class="wrap">
+  <section class="hero">
+    <div>
+      <h1 aria-label="Tu tiroides, en orden."><span class="w" style="--i:0"><span>Tu</span></span> <span class="w" style="--i:1"><span>tiroides,</span></span><br /><span class="w g" style="--i:2"><span>en</span></span> <span class="w g" style="--i:3"><span>orden.</span></span></h1>
+      <p>Síntomas, levotiroxina y analíticas en tu móvil. Sin cuentas y sin internet.</p>
+      <a class="btn btn-xl" href="#beta">Probar la beta</a>
+    </div>
+    <div class="scene" id="scene">
+      <div class="tilt">
+        <div class="device"><img src="img/inicio.webp" alt="Pantalla de inicio de HashiApp" /></div>
+        <div class="float f1"><b>22 min</b><span>para tu café</span></div>
+        <div class="float f2"><b>TSH 2,1</b><span>en tu franja óptima</span></div>
+        <div class="float f3"><b>Fatiga: leve</b><span>mejor que la semana pasada</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="demo" id="medicacion">
+    <div>
+      <h2 class="title reveal">Pruébalo aquí mismo.</h2>
+      <p class="lead reveal">La levotiroxina se absorbe peor con café, hierro o calcio cerca. HashiApp cuenta el tiempo por ti y te avisa si te adelantas.</p>
+    </div>
+    <div class="panel reveal">
+      <div class="ring">
+        <svg viewBox="0 0 260 260"><circle class="bg" cx="130" cy="130" r="120" /><circle class="fg" id="fg" cx="130" cy="130" r="120" /></svg>
+        <div class="in"><b id="clock">0:00</b><span id="state">Sin toma hoy</span></div>
+      </div>
+      <div class="locks">
+        <div class="lock" data-at="60"><span>Café y desayuno</span><em>Espera 60 min</em></div>
+        <div class="lock" data-at="240"><span>Hierro</span><em>Espera 4 h</em></div>
+        <div class="lock" data-at="240"><span>Calcio</span><em>Espera 4 h</em></div>
+      </div>
+      <div class="demo-actions"><button class="btn" id="take">Tomar levotiroxina</button><small>Demostración acelerada</small></div>
+    </div>
+  </section>
+</div>
+
+<section class="hs" id="app">
+  <div class="hs-sticky"><div class="hs-track">
+    <article class="slide">
+      <span class="ghost">Síntomas</span>
+      <div><h3>Tu día, en dos toques.</h3><p>Marcas solo lo que notas y guardas. Pensado para los días de niebla mental.</p></div>
+      <div class="dev"><img loading="lazy" src="img/sintomas.webp" alt="Pantalla de síntomas" /></div>
+      <ul><li><b>3 niveles</b>Leve, media o fuerte</li><li><b>0 teclas</b>No hay que escribir nada</li></ul>
+    </article>
+    <article class="slide">
+      <span class="ghost">Medicación</span>
+      <div><h3>La ventana de absorción, resuelta.</h3><p>Registra cada toma con un toque. La app hace la cuenta.</p></div>
+      <div class="dev"><img loading="lazy" src="img/medicacion.webp" alt="Ventana de absorción activa" /></div>
+      <ul><li><b>60 min</b>Hasta el café</li><li><b>4 h</b>Hasta el hierro o el calcio</li></ul>
+    </article>
+    <article class="slide">
+      <span class="ghost">Laboratorio</span>
+      <div><h3>Tus analíticas, por fin claras.</h3><p>Importa el PDF del laboratorio. La app lo lee dentro de tu móvil.</p></div>
+      <div class="dev"><img loading="lazy" src="img/tsh.webp" alt="Evolución de la TSH" /></div>
+      <ul><li><b>5 marcadores</b>TSH, T4, T3 y anticuerpos</li><li><b>1 gráfico</b>Con toda tu evolución</li></ul>
+    </article>
+    <article class="slide">
+      <span class="ghost">Tendencias</span>
+      <div><h3>Cómo vas, de un vistazo.</h3><p>Tus síntomas junto al sueño, el pulso y los pasos de tu móvil.</p></div>
+      <div class="dev"><img loading="lazy" src="img/tendencias.webp" alt="Pantalla de tendencias" /></div>
+      <ul><li><b>7, 30 o 90</b>Días a la vista</li><li><b>Listo</b>Para enseñar en la consulta</li></ul>
+    </article>
+  </div></div>
+</section>
+
+<section class="rec" id="recetas">
+  <div class="wrap"><h2 class="title reveal">Y además, 24 recetas.</h2><p class="lead reveal">Ideas sencillas con filtros de dieta: AIP, sin gluten, sin lactosa y más.</p></div>
+  <div class="rows" aria-hidden="true">
+    <div class="row" id="rowA"></div>
+    <div class="row b" id="rowB"></div>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="sec" id="caracteristicas">
+    <h2 class="title reveal">Pensada para los días de niebla mental.</h2>
+    <p class="lead reveal">Una cosa por pantalla, letra grande y nada que te distraiga.</p>
+        <div class="news-grid">
+          <article class="news-card reveal">
+            <h3>Una pregunta cada vez</h3>
+            <p>La configuración inicial va paso a paso, y un tutorial te enseña cada pestaña.</p>
+          </article>
+          <article class="news-card reveal">
+            <h3>Colores a tu gusto</h3>
+            <p>Varias paletas tranquilas, todas con el contraste comprobado para leer bien.</p>
+          </article>
+          <article class="news-card reveal">
+            <h3>Solo tus síntomas</h3>
+            <p>Oculta los que no tienes y ordena el resto como te resulte más cómodo.</p>
+          </article>
+          <article class="news-card reveal">
+            <h3>Bloqueo con PIN o huella</h3>
+            <p>Opcional, con tu cara o tu huella. Se vuelve a bloquear al salir de la app.</p>
+          </article>
+          <article class="news-card reveal">
+            <h3>Copia de seguridad</h3>
+            <p>Un archivo con la fecha en el nombre que guardas donde quieras, también en Drive.</p>
+          </article>
+          <article class="news-card reveal">
+            <h3>Funciona siempre</h3>
+            <p>Sin cobertura, en el avión o en la sala de espera: no necesita conexión.</p>
+          </article>
+          <article class="news-card reveal">
+            <h3>Tu perfil médico</h3>
+            <p>Diagnóstico, medicación y dosis, a mano cuando te lo pregunten en la consulta.</p>
+          </article>
+          <article class="news-card reveal">
+            <h3>Borrar mis datos</h3>
+            <p>Un botón borra todo lo que hay en el móvil. Sin solicitudes ni esperas.</p>
+          </article>
+        </div>
+  </section>
+
+  <section class="zero" id="privacidad">
+    <div class="n reveal" aria-hidden="true">0</div>
+    <h2 class="words" aria-label="Cero cuentas, cero servidores, cero anuncios"><div aria-hidden="true">cuentas<br />servidores<br />anuncios<br />cuentas</div></h2>
+    <p class="lead reveal">Lo que registras se guarda dentro de tu móvil. Ni nosotros podemos verlo. Solo sale de ahí si tú haces una copia de seguridad.</p>
+        <ul class="privacy-facts">
+          <li class="reveal"><strong>Sin internet</strong><span>la app no tiene permiso para conectarse</span></li>
+          <li class="reveal"><strong>Sin cuenta</strong><span>ni correo, ni contraseña, ni registro</span></li>
+          <li class="reveal"><strong>Sin servidor</strong><span>no guardamos nada en ningún sitio</span></li>
+          <li class="reveal"><strong>Sin anuncios</strong><span>ni seguimiento, ni venta de datos</span></li>
+        </ul>
+    <a class="text-link reveal" href="privacidad.html">Lee la política de privacidad</a>
+  </section>
+
+  <section class="beta" id="beta">
+    <h2 class="reveal">Pruébala antes que nadie.</h2>
+    <div class="beta-card reveal">
+          <p class="beta-lead">
+            Antes de salir en Google Play, HashiApp necesita personas con Hashimoto o hipotiroidismo
+            que la usen unas semanas. Es gratis.
+          </p>
+          <ol class="beta-steps">
+            <li>
+              <strong>Escríbenos desde tu Gmail</strong>, el de la cuenta de Google que usas en
+              Google Play en tu móvil Android.
+            </li>
+            <li><strong>Te mandamos el enlace</strong> para apuntarte a la beta en Google Play.</li>
+            <li>
+              <strong>Instálala y úsala al menos 14 días.</strong> Cuéntanos qué falla o qué echas de
+              menos respondiendo al correo.
+            </li>
+          </ol>
+          <a class="btn btn-xl" href="mailto:hola@hashiapp.es?subject=Quiero%20probar%20la%20beta%20de%20HashiApp">Quiero probarla</a>
+          <p class="beta-note">
+            Usamos tu correo solo para la beta y lo borramos cuando acabe, o antes si nos lo pides.
+            Lo que registres en la app se queda en tu móvil, también durante la beta.
+            <a href="privacidad.html#beta">Privacidad</a>.
+          </p>
+    </div>
+  </section>
+
+  <section class="sec" id="guias">
+    <h2 class="title reveal">Guías paso a paso.</h2>
+    <p class="lead reveal">Cómo se usa cada parte de la app, con capturas reales.</p>
+        <div class="guide-grid">
+          <a class="guide-card reveal" href="guias/primeros-pasos.html">
+            <h3>Primeros pasos con HashiApp</h3>
+            <p>Las cinco pestañas y qué hacer el primer día.</p>
+          </a>
+          <a class="guide-card reveal" href="guias/ventana-de-absorcion.html">
+            <h3>Levotiroxina, café, hierro y calcio</h3>
+            <p>Cómo usa la app la ventana de absorción.</p>
+          </a>
+          <a class="guide-card reveal" href="guias/registrar-sintomas.html">
+            <h3>Registrar síntomas en segundos</h3>
+            <p>El check-in diario, el historial y la escala.</p>
+          </a>
+          <a class="guide-card reveal" href="guias/analiticas-desde-pdf.html">
+            <h3>Guardar tus analíticas</h3>
+            <p>A mano o desde el PDF del laboratorio.</p>
+          </a>
+          <a class="guide-card reveal" href="guias/tendencias-y-salud.html">
+            <h3>Tendencias y datos de salud del móvil</h3>
+            <p>Síntomas, sueño, pulso y pasos, juntos.</p>
+          </a>
+          <a class="guide-card reveal" href="guias/recetas.html">
+            <h3>Recetas y filtros de dieta</h3>
+            <p>Buscar, filtrar y guardar recetas.</p>
+          </a>
+          <a class="guide-card reveal" href="guias/copias-y-pin.html">
+            <h3>Copias de seguridad y PIN</h3>
+            <p>Protege tu historial y llévalo a otro móvil.</p>
+          </a>
+        </div>
+  </section>
+
+  <section class="sec" id="preguntas">
+    <h2 class="title reveal">Preguntas frecuentes.</h2>
+        <div class="faq-list">
+          <details class="reveal">
+            <summary>¿HashiApp sustituye a mi médico?</summary>
+            <p>
+              No. HashiApp no diagnostica ni recomienda tratamientos. Te ayuda a registrar lo que te
+              pasa y a llevarlo ordenado a la consulta. Cualquier cambio en tu medicación lo decide
+              tu médico.
+            </p>
+          </details>
+          <details class="reveal">
+            <summary>¿Dónde se guardan mis datos?</summary>
+            <p>
+              Solo en tu móvil. La app no tiene permiso para conectarse a internet, no pide cuenta y
+              no hay ningún servidor. Nadie más, tampoco nosotros, puede ver lo que registras.
+            </p>
+          </details>
+          <details class="reveal">
+            <summary>¿Y si cambio de móvil o lo pierdo?</summary>
+            <p>
+              Haz una copia de seguridad desde Ajustes. Es un archivo con la fecha en el nombre que
+              puedes guardar donde quieras, por ejemplo en Google Drive, y restaurar en el móvil
+              nuevo. Sin copia, si pierdes el móvil se pierden los datos.
+            </p>
+          </details>
+          <details class="reveal">
+            <summary>¿Cómo importo mis analíticas?</summary>
+            <p>
+              Abre el PDF que te da el laboratorio desde la pestaña Laboratorio. La app lee los
+              valores de tiroides en el propio móvil y te los enseña para que los revises antes de
+              guardar. También puedes apuntarlos a mano.
+            </p>
+          </details>
+          <details class="reveal">
+            <summary>¿Para qué pide acceso a Health Connect?</summary>
+            <p>
+              Para leer tus pasos, tu pulso en reposo y tu sueño del día anterior y enseñarlos junto
+              a tus síntomas en Tendencias. Es opcional, solo lee y esos datos tampoco salen del
+              móvil.
+            </p>
+          </details>
+          <details class="reveal">
+            <summary>¿En qué móviles funciona?</summary>
+            <p>En Android 8.0 o superior. La versión de iPhone llegará más adelante.</p>
+          </details>
+        </div>
+  </section>
+
+      <aside class="disclaimer reveal">
+        <p>
+          <strong>Importante:</strong> HashiApp es una herramienta de apoyo personal. No es un
+          producto sanitario, no diagnostica, no prescribe y no sustituye la valoración de un
+          profesional sanitario. Ante cualquier duda sobre tu salud o tu tratamiento, consulta a tu
+          médico.
+        </p>
+      </aside>
+</div>
+</main>
+    <footer class="footer wrap">
+      <a class="brand brand-small" href="./" aria-label="HashiApp, inicio">
+        <img loading="lazy" src="logo.svg" alt="" width="28" height="28" />
+        <span class="wordmark">Hashi<span class="light">App</span></span>
+      </a>
+      <nav aria-label="Pie de página">
+        <a href="sobre-nosotros.html">Sobre HashiApp</a>
+        <a href="privacidad.html">Privacidad</a>
+        <a href="condiciones.html">Condiciones de uso</a>
+        <a href="aviso-legal.html">Aviso legal</a>
+        <a href="aviso-legal.html#contacto">Contacto</a>
+        <a href="mailto:hola@hashiapp.es">hola@hashiapp.es</a>
+      </nav>
+      <p class="muted">© 2026 HashiApp</p>
+    </footer>
+
+    <script src="site.js"></script>
+    <script src="home.js"></script>
+  </body>
+</html>
