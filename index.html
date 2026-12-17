@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>App para el seguimiento de Hashimoto e hipotiroidismo | HashiApp</title>
+    <title>App para Hashimoto e hipotiroidismo, sin internet | HashiApp</title>
     <meta
       name="description"
-      content="App para llevar tu Hashimoto o hipotiroidismo: síntomas, levotiroxina con su ventana de absorción, analíticas desde el PDF del laboratorio y recetas. Tus datos nunca salen del móvil."
+      content="Apunta síntomas, levotiroxina y analíticas de Hashimoto o hipotiroidismo. Gratis, sin cuenta y sin internet: tus datos no salen del móvil."
     />
     <link rel="canonical" href="https://hashiapp.es/" />
     <meta property="og:type" content="website" />
@@ -19,7 +19,10 @@
       content="Síntomas, medicación, analíticas y recetas para Hashimoto e hipotiroidismo. Sin cuentas y sin internet: tus datos se quedan en tu móvil."
     />
     <meta property="og:image" content="https://hashiapp.es/og-image.png" />
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="HashiApp · Tu tiroides, en orden y en tu móvil" />
+    <meta name="twitter:description" content="Síntomas, medicación, analíticas y recetas para Hashimoto e hipotiroidismo. Sin cuentas y sin internet: tus datos se quedan en tu móvil." />
+    <meta name="twitter:image" content="https://hashiapp.es/og-image.png" />
     <meta name="theme-color" content="#070a08" />
     <link rel="icon" href="logo.svg" type="image/svg+xml" />
     <link rel="icon" href="favicon.png" sizes="48x48" />
@@ -33,15 +36,29 @@
             "@id": "https://hashiapp.es/#website",
             "name": "HashiApp",
             "url": "https://hashiapp.es/",
-            "inLanguage": "es-ES"
+            "inLanguage": "es-ES",
+            "publisher": { "@id": "https://hashiapp.es/#organization" }
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://hashiapp.es/#organization",
+            "name": "HashiApp",
+            "url": "https://hashiapp.es/",
+            "logo": "https://hashiapp.es/icon-512.png",
+            "email": "hola@hashiapp.es"
           },
           {
             "@type": "MobileApplication",
             "name": "HashiApp",
             "operatingSystem": "Android 8.0 o superior",
             "applicationCategory": "HealthApplication",
-            "softwareVersion": "0.1.14",
             "inLanguage": "es-ES",
+            "publisher": { "@id": "https://hashiapp.es/#organization" },
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+            "about": [
+              { "@type": "MedicalCondition", "name": "Tiroiditis de Hashimoto", "sameAs": "https://es.wikipedia.org/wiki/Tiroiditis_de_Hashimoto" },
+              { "@type": "MedicalCondition", "name": "Hipotiroidismo", "sameAs": "https://es.wikipedia.org/wiki/Hipotiroidismo" }
+            ],
             "description": "Seguimiento personal de Hashimoto e hipotiroidismo: síntomas, levotiroxina con su ventana de absorción, analíticas importadas del PDF del laboratorio y recetas con filtros de dieta. Todos los datos se quedan en el móvil."
           },
           {
@@ -116,13 +133,13 @@
 <div class="wrap">
   <section class="hero">
     <div>
-      <h1 aria-label="Tu tiroides, en orden."><span class="w" style="--i:0"><span>Tu</span></span> <span class="w" style="--i:1"><span>tiroides,</span></span><br /><span class="w g" style="--i:2"><span>en</span></span> <span class="w g" style="--i:3"><span>orden.</span></span></h1>
+      <h1 aria-label="App para Hashimoto e hipotiroidismo. Tu tiroides, en orden."><span class="kicker">App para Hashimoto e hipotiroidismo</span><span class="w" style="--i:0"><span>Tu</span></span> <span class="w" style="--i:1"><span>tiroides,</span></span><br /><span class="w g" style="--i:2"><span>en</span></span> <span class="w g" style="--i:3"><span>orden.</span></span></h1>
       <p>Síntomas, levotiroxina y analíticas en tu móvil. Sin cuentas y sin internet.</p>
       <a class="btn btn-xl" href="#beta">Probar la beta</a>
     </div>
     <div class="scene" id="scene">
       <div class="tilt">
-        <div class="device"><img src="img/inicio.webp" alt="Pantalla de inicio de HashiApp" /></div>
+        <div class="device"><img src="img/inicio.webp" width="610" height="1297" alt="Pantalla de inicio de HashiApp" /></div>
         <div class="float f1"><b>22 min</b><span>para tu café</span></div>
         <div class="float f2"><b>TSH 2,1</b><span>en tu franja óptima</span></div>
         <div class="float f3"><b>Fatiga: leve</b><span>mejor que la semana pasada</span></div>
@@ -155,25 +172,25 @@
     <article class="slide">
       <span class="ghost">Síntomas</span>
       <div><h3>Tu día, en dos toques.</h3><p>Marcas solo lo que notas y guardas. Pensado para los días de niebla mental.</p></div>
-      <div class="dev"><img loading="lazy" src="img/sintomas.webp" alt="Pantalla de síntomas" /></div>
+      <div class="dev"><img loading="lazy" src="img/sintomas.webp" width="610" height="1297" alt="Pantalla de síntomas" /></div>
       <ul><li><b>3 niveles</b>Leve, media o fuerte</li><li><b>0 teclas</b>No hay que escribir nada</li></ul>
     </article>
     <article class="slide">
       <span class="ghost">Medicación</span>
       <div><h3>La ventana de absorción, resuelta.</h3><p>Registra cada toma con un toque. La app hace la cuenta.</p></div>
-      <div class="dev"><img loading="lazy" src="img/medicacion.webp" alt="Ventana de absorción activa" /></div>
+      <div class="dev"><img loading="lazy" src="img/medicacion.webp" width="610" height="1297" alt="Ventana de absorción activa" /></div>
       <ul><li><b>60 min</b>Hasta el café</li><li><b>4 h</b>Hasta el hierro o el calcio</li></ul>
     </article>
     <article class="slide">
       <span class="ghost">Laboratorio</span>
       <div><h3>Tus analíticas, por fin claras.</h3><p>Importa el PDF del laboratorio. La app lo lee dentro de tu móvil.</p></div>
-      <div class="dev"><img loading="lazy" src="img/tsh.webp" alt="Evolución de la TSH" /></div>
+      <div class="dev"><img loading="lazy" src="img/tsh.webp" width="610" height="1297" alt="Evolución de la TSH" /></div>
       <ul><li><b>5 marcadores</b>TSH, T4, T3 y anticuerpos</li><li><b>1 gráfico</b>Con toda tu evolución</li></ul>
     </article>
     <article class="slide">
       <span class="ghost">Tendencias</span>
       <div><h3>Cómo vas, de un vistazo.</h3><p>Tus síntomas junto al sueño, el pulso y los pasos de tu móvil.</p></div>
-      <div class="dev"><img loading="lazy" src="img/tendencias.webp" alt="Pantalla de tendencias" /></div>
+      <div class="dev"><img loading="lazy" src="img/tendencias.webp" width="610" height="1297" alt="Pantalla de tendencias" /></div>
       <ul><li><b>7, 30 o 90</b>Días a la vista</li><li><b>Listo</b>Para enseñar en la consulta</li></ul>
     </article>
   </div></div>
