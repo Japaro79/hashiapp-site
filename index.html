@@ -54,6 +54,8 @@
             "applicationCategory": "HealthApplication",
             "inLanguage": "es-ES",
             "publisher": { "@id": "https://hashiapp.es/#organization" },
+            "softwareVersion": "0.1.20",
+            "downloadUrl": "https://github.com/Japaro79/hashiapp-site/releases/latest/download/hashi.apk",
             "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
             "about": [
               { "@type": "MedicalCondition", "name": "Tiroiditis de Hashimoto", "sameAs": "https://es.wikipedia.org/wiki/Tiroiditis_de_Hashimoto" },
@@ -126,7 +128,7 @@
 <header class="nav" id="arriba">
   <a class="brand" href="./" aria-label="HashiApp, inicio"><img src="icon.png" alt="" width="26" height="26" />HashiApp</a>
   <a class="l" href="#medicacion">Medicación</a><a class="l" href="#app">La app</a><a class="l" href="#recetas">Recetas</a><a class="l" href="#privacidad">Privacidad</a><a class="l" href="#guias">Guías</a><a class="l" href="#preguntas">Preguntas</a>
-  <a class="btn" href="#beta">Probar la beta</a>
+  <a class="btn" href="#descargar">Descargar</a>
 </header>
 <main id="contenido">
 
@@ -135,7 +137,7 @@
     <div>
       <h1 aria-label="App para Hashimoto e hipotiroidismo. Tu tiroides, en orden."><span class="kicker">App para Hashimoto e hipotiroidismo</span><span class="w" style="--i:0"><span>Tu</span></span> <span class="w" style="--i:1"><span>tiroides,</span></span><br /><span class="w g" style="--i:2"><span>en</span></span> <span class="w g" style="--i:3"><span>orden.</span></span></h1>
       <p>Síntomas, levotiroxina y analíticas en tu móvil. Sin cuentas y sin internet.</p>
-      <a class="btn btn-xl" href="#beta">Probar la beta</a>
+      <a class="btn btn-xl" href="#descargar">Descargar</a>
     </div>
     <div class="scene" id="scene">
       <div class="tilt">
@@ -257,28 +259,41 @@
     <a class="text-link reveal" href="privacidad.html">Lee la política de privacidad</a>
   </section>
 
-  <section class="beta" id="beta">
-    <h2 class="reveal">Pruébala antes que nadie.</h2>
+  <section class="beta" id="descargar">
+    <h2 class="reveal">Descárgala en tu Android.</h2>
     <div class="beta-card reveal">
           <p class="beta-lead">
-            Antes de salir en Google Play, HashiApp necesita personas con Hashimoto o hipotiroidismo
-            que la usen unas semanas. Es gratis.
+            HashiApp está en beta y se descarga desde esta web, no desde Google Play. Es gratis y no
+            pide registro.
           </p>
           <ol class="beta-steps">
+            <li><strong>Descarga el archivo</strong> desde el navegador de tu móvil y ábrelo.</li>
             <li>
-              <strong>Escríbenos desde tu Gmail</strong>, el de la cuenta de Google que usas en
-              Google Play en tu móvil Android.
+              <strong>Permite la instalación.</strong> Android te pedirá autorizar a tu navegador a
+              instalar aplicaciones. Puedes quitar ese permiso al terminar.
             </li>
-            <li><strong>Te mandamos el enlace</strong> para apuntarte a la beta en Google Play.</li>
             <li>
-              <strong>Instálala y úsala al menos 14 días.</strong> Cuéntanos qué falla o qué echas de
-              menos respondiendo al correo.
+              <strong>Lee el aviso de Google Play Protect</strong>, si aparece. Puede salir en apps
+              que no vienen de Google Play. No hace falta que desactives Play Protect.
             </li>
           </ol>
-          <a class="btn btn-xl" href="mailto:hola@hashiapp.es?subject=Quiero%20probar%20la%20beta%20de%20HashiApp">Quiero probarla</a>
+          <a class="btn btn-xl" href="https://github.com/Japaro79/hashiapp-site/releases/latest/download/hashi.apk">Descargar APK</a>
           <p class="beta-note">
-            Usamos tu correo solo para la beta y lo borramos cuando acabe, o antes si nos lo pides.
-            Lo que registres en la app se queda en tu móvil, también durante la beta.
+            Versión 0.1.20 · 34 MB · Android 8.0 o superior, 64 bits (la mayoría de los móviles).
+          </p>
+          <p class="beta-note">
+            La app no se actualiza sola, porque no se conecta a internet. Las versiones nuevas se
+            publican aquí: instálalas encima, sin borrar la app, para conservar tus datos. Haz antes
+            una copia de seguridad.
+          </p>
+          <details class="beta-check">
+            <summary>Comprobar el archivo (SHA-256)</summary>
+            <p>Si la huella del archivo descargado no coincide con esta, no lo instales.</p>
+            <code>d3e4e8a3dbe705217427737149d505b7d918fc979c6bd8ff9b49bfda2f794785</code>
+          </details>
+          <p class="beta-note">
+            ¿Algo falla o echas algo de menos? Escríbenos a
+            <a href="mailto:hola@hashiapp.es?subject=Beta%20de%20HashiApp">hola@hashiapp.es</a>.
             <a href="privacidad.html#beta">Privacidad</a>.
           </p>
     </div>
@@ -362,8 +377,15 @@
             </p>
           </details>
           <details class="reveal">
+            <summary>¿Por qué no está en Google Play?</summary>
+            <p>
+              Google Play exige una cuenta de empresa para publicar apps relacionadas con datos
+              médicos, y ahora no la tenemos. Por eso la ofrecemos aquí.
+            </p>
+          </details>
+          <details class="reveal">
             <summary>¿En qué móviles funciona?</summary>
-            <p>En Android 8.0 o superior. La versión de iPhone llegará más adelante.</p>
+            <p>En Android 8.0 o superior de 64 bits. La versión de iPhone llegará más adelante.</p>
           </details>
         </div>
   </section>

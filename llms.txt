@@ -1,6 +1,6 @@
 # HashiApp
 
-> App para Android de seguimiento personal de la enfermedad de Hashimoto y del hipotiroidismo. Funciona sin internet, sin cuenta y sin servidor: los datos se guardan solo en el móvil. Gratis y sin anuncios. Próximamente en Google Play.
+> App para Android de seguimiento personal de la enfermedad de Hashimoto y del hipotiroidismo. Funciona sin internet, sin cuenta y sin servidor: los datos se guardan solo en el móvil. Gratis y sin anuncios. En beta: se descarga como APK desde https://hashiapp.es/#descargar, no desde Google Play.
 
 HashiApp no es un producto sanitario: no diagnostica, no prescribe y no sustituye a un profesional sanitario.
 
